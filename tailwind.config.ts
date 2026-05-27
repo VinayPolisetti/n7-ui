@@ -13,7 +13,17 @@ export default {
       },
     },
     extend: {
+      fontFamily: {
+        archivo: ['Archivo', '-apple-system', 'sans-serif'],
+        'chivo-mono': ['Chivo Mono', 'monospace'],
+        roboto: ['Roboto', 'sans-serif'],
+      },
       colors: {
+        brand: {
+          dark: '#000D12',
+          light: '#E9F4F9',
+          muted: '#586E84',
+        },
         border: "hsl(var(--border))",
         input: "hsl(var(--input))",
         ring: "hsl(var(--ring))",
