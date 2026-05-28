@@ -119,3 +119,12 @@
     white-space: pre;
   }
 }
+
+@layer utilities {
+  .text-gradient-fade {
+    background: linear-gradient(180deg, rgba(233, 244, 249, 0.56) 68.76%, rgba(233, 244, 249, 0.00) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+}

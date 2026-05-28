@@ -1,8 +1,25 @@
+import Frame12CB7Intro from "./sections/Frame12CB7Intro";
+import Frame80CB7Features from "./sections/Frame80CB7Features";
+import Frame82CB7CTA from "./sections/Frame82CB7CTA";
+import Frame79N7DigitalBanking from "./sections/Frame79N7DigitalBanking";
+import Frame40Insights from "./sections/Frame40Insights";
+import Frame41CaseStudies from "./sections/Frame41CaseStudies";
+import Frame43SimpleCTA from "./sections/Frame43SimpleCTA";
+import Frame42Footer from "./sections/Frame42Footer";
+
 export default function Index() {
   return (
     <main className="bg-[#000D12] font-archivo text-[#E9F4F9] overflow-x-hidden">
       <HeroSection />
       <SolutionsSection />
+      <Frame12CB7Intro />
+      <Frame80CB7Features />
+      <Frame82CB7CTA />
+      <Frame79N7DigitalBanking />
+      <Frame40Insights />
+      <Frame41CaseStudies />
+      <Frame43SimpleCTA />
+      <Frame42Footer />
     </main>
   );
 }

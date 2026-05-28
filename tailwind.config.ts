@@ -19,11 +19,14 @@ export default {
         roboto: ['Roboto', 'sans-serif'],
       },
       colors: {
-        brand: {
-          dark: '#000D12',
-          light: '#E9F4F9',
-          muted: '#586E84',
-        },
+        "brand-dark": "#000D12",
+        "brand-navy": "#01141B",
+        "brand-card": "#07193C",
+        "brand-blue": "#00B4FD",
+        "brand-white": "#E9F4F9",
+        "brand-accent": "#2490BB",
+        "brand-gray": "#586E84",
+        "brand-indicator": "#0B4B63",
         border: "hsl(var(--border))",
         input: "hsl(var(--input))",
         ring: "hsl(var(--ring))",
@@ -75,25 +78,31 @@ export default {
       },
       keyframes: {
         "accordion-down": {
-          from: {
-            height: "0",
-          },
-          to: {
-            height: "var(--radix-accordion-content-height)",
-          },
+          from: { height: "0" },
+          to: { height: "var(--radix-accordion-content-height)" },
         },
         "accordion-up": {
-          from: {
-            height: "var(--radix-accordion-content-height)",
-          },
-          to: {
-            height: "0",
-          },
+          from: { height: "var(--radix-accordion-content-height)" },
+          to: { height: "0" },
+        },
+        scroll: {
+          "0%": { transform: "translateX(0)" },
+          "100%": { transform: "translateX(-50%)" },
+        },
+        "slide-in": {
+          from: { opacity: "0", transform: "translateX(40px)" },
+          to: { opacity: "1", transform: "translateX(0)" },
+        },
+        "slide-out": {
+          from: { opacity: "1", transform: "translateX(0)" },
+          to: { opacity: "0", transform: "translateX(-40px)" },
         },
       },
       animation: {
         "accordion-down": "accordion-down 0.2s ease-out",
         "accordion-up": "accordion-up 0.2s ease-out",
+        scroll: "scroll 25s linear infinite",
+        "slide-in": "slide-in 0.4s ease-out",
       },
     },
   },
