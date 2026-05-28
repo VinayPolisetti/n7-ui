@@ -51,7 +51,7 @@ function HeroSection() {
       />
 
       {/* Main content area */}
-      <div className="relative flex-1 flex flex-col lg:flex-row items-center lg:items-start px-6 sm:px-10 lg:px-20 pt-16 lg:pt-0 lg:justify-between">
+      <div className="relative flex-1 flex flex-col lg:flex-row items-center lg:items-start px-6 sm:px-10 lg:px-20 pt-32 lg:pt-0 lg:justify-between">
         {/* Left: Hero text + CTAs */}
         <div className="flex flex-col gap-12 lg:gap-[52px] max-w-[640px] w-full lg:pt-[212px] z-10">
           <div className="flex flex-col gap-4">
