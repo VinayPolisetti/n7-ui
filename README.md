@@ -8,20 +8,20 @@ This repository contains the frontend application and backend API for the True-N
 flowchart LR
     Client[Browser / SPA] -->|REST / JSON| Server[Express API Server]
     
-    subgraph Frontend [React Frontend (Vite)]
-        UI[React Components] --> Query[React Query]
-        Query --> API_Client[API Client]
+    subgraph Frontend ["React Frontend (Vite)"]
+        UI["React Components"] --> Query["React Query"]
+        Query --> API_Client["API Client"]
     end
     
-    subgraph Backend [Node.js Backend]
-        Server --> Routes[Route Handlers]
-        Routes --> Logic[Controllers & Logic]
-        Logic --> DB[(Database / External APIs)]
+    subgraph Backend ["Node.js Backend"]
+        Server --> Routes["Route Handlers"]
+        Routes --> Logic["Controllers & Logic"]
+        Logic --> DB[("Database / External APIs")]
     end
     
-    subgraph Shared [Shared Definitions]
-        Zod[Zod Schemas]
-        Types[TS Interfaces]
+    subgraph Shared ["Shared Definitions"]
+        Zod["Zod Schemas"]
+        Types["TS Interfaces"]
     end
     
     Frontend -.->|Validates| Shared

@@ -1,13 +1,11 @@
 import React from "react";
+import mobile1Png from "@/assets/mobile_1.png";
+import mobile2Png from "@/assets/mobile_2.png";
+import mobile3Png from "@/assets/mobile_3.png";
 
-const PHONE_FRAME =
-  "https://api.builder.io/api/v1/image/assets/TEMP/cdafb01bae2ea42cf3a7024d3c5010b84d60d293?width=537";
-const SCREEN_1 =
-  "https://api.builder.io/api/v1/image/assets/TEMP/157a2225bd1ad9db1ee9655e29da3a81c5d774b7?width=481";
-const SCREEN_2 =
-  "https://api.builder.io/api/v1/image/assets/TEMP/440a16fc43a7746e76006d60e0a444ac0bbe2575?width=481";
-const SCREEN_3 =
-  "https://api.builder.io/api/v1/image/assets/TEMP/438da49ba59db846283c1df03b607c08e08f7c67?width=481";
+const SCREEN_1 = mobile1Png;
+const SCREEN_2 = mobile2Png;
+const SCREEN_3 = mobile3Png;
 const WAVE_IMG =
   "https://api.builder.io/api/v1/image/assets/TEMP/87879a1a326463593f26fe504402f09e0b5c1dd8?width=186";
 
@@ -71,14 +69,11 @@ function CheckItem({ text }: { text: string }) {
 function PhoneMockup({ screenSrc }: { screenSrc: string }) {
   return (
     <div className="relative flex-shrink-0 w-[268px] h-[543px]">
-      <img src={PHONE_FRAME} alt="" className="absolute inset-0 w-full h-full" />
-      <div className="absolute left-[15px] top-[12px] w-[239px] h-[518px] overflow-hidden rounded-[30px]">
-        <img
-          src={screenSrc}
-          alt="App screen"
-          className="absolute -left-px -top-px w-[241px] h-[520px]"
-        />
-      </div>
+      <img 
+        src={screenSrc} 
+        alt="App screen mockup" 
+        className="absolute inset-0 w-full h-full object-contain" 
+      />
     </div>
   );
 }
@@ -155,24 +150,71 @@ export default function Frame79N7DigitalBanking() {
       <section className="bg-[#E9F4F9] relative overflow-hidden">
         {/* Decorative large watermark text */}
         <div className="absolute inset-0 pointer-events-none select-none overflow-hidden">
-          <span
-            className="absolute font-archivo font-medium leading-[120%] text-transparent left-[19%] -top-4 opacity-50 whitespace-nowrap"
+          <svg
+            aria-hidden
+            className="absolute select-none pointer-events-none opacity-50"
             style={{
-              fontSize: "clamp(200px, 40vw, 573px)",
-              WebkitTextStroke: "1.59px #000D12",
+              left: "20.9%",
+              top: "55px",
+              width: "100%",
+              height: "100%",
+              overflow: "visible",
             }}
           >
-            N7
-          </span>
-          <span
-            className="absolute font-archivo font-medium leading-[120%] text-transparent right-[-2%] top-[36%] opacity-20 whitespace-nowrap"
+            <defs>
+              <linearGradient id="n7MainTextStroke1" x1="40%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stopColor="#006efdff" stopOpacity="0.85" />
+                <stop offset="100%" stopColor="#001C26" stopOpacity="0.02" />
+              </linearGradient>
+            </defs>
+            <text
+              x="0"
+              y="0"
+              dominantBaseline="hanging"
+              className="font-archivo font-medium"
+              style={{
+                fontSize: "clamp(200px, 40vw, 573px)",
+                fill: "transparent",
+                stroke: "url(#n7MainTextStroke1)",
+                strokeWidth: "1.59px",
+              }}
+            >
+              N7
+            </text>
+          </svg>
+          <svg
+            aria-hidden
+            className="absolute select-none pointer-events-none opacity-20"
             style={{
-              fontSize: "clamp(300px, 60vw, 1524px)",
-              WebkitTextStroke: "1px #000D12",
+              right: "-2%",
+              top: "36%",
+              width: "100%",
+              height: "100%",
+              overflow: "visible",
             }}
           >
-            7
-          </span>
+            <defs>
+              <linearGradient id="n7MainTextStroke2" x1="40%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stopColor="#006efdff" stopOpacity="0.85" />
+                <stop offset="100%" stopColor="#001C26" stopOpacity="0.02" />
+              </linearGradient>
+            </defs>
+            <text
+              x="100%"
+              y="0"
+              textAnchor="end"
+              dominantBaseline="hanging"
+              className="font-archivo font-medium"
+              style={{
+                fontSize: "clamp(300px, 60vw, 1524px)",
+                fill: "transparent",
+                stroke: "url(#n7MainTextStroke2)",
+                strokeWidth: "1px",
+              }}
+            >
+              7
+            </text>
+          </svg>
           {/* Glow circle top-right */}
           <div
             className="absolute rounded-full opacity-5"
