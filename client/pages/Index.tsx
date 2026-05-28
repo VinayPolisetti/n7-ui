@@ -6,10 +6,12 @@ import Frame40Insights from "./sections/Frame40Insights";
 import Frame41CaseStudies from "./sections/Frame41CaseStudies";
 import Frame43SimpleCTA from "./sections/Frame43SimpleCTA";
 import Frame42Footer from "./sections/Frame42Footer";
+import Navbar from "../components/Navbar";
 
 export default function Index() {
   return (
     <main className="bg-[#000D12] font-archivo text-[#E9F4F9] overflow-x-hidden">
+      <Navbar />
       <HeroSection />
       <SolutionsSection />
       <Frame12CB7Intro />
