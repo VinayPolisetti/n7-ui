@@ -324,15 +324,39 @@ export default function Frame79N7DigitalBanking() {
       >
         {/* Decorative N7 watermark */}
         <div className="absolute inset-0 pointer-events-none select-none overflow-hidden">
-          <span
-            className="absolute font-archivo font-medium leading-[120%] text-transparent right-[-5%] top-[-30%] opacity-50 whitespace-nowrap"
+          <svg
+            aria-hidden
+            className="absolute select-none pointer-events-none opacity-50"
             style={{
-              fontSize: "clamp(200px, 40vw, 573px)",
-              WebkitTextStroke: "1.59px #000D12",
+              right: "-6%",
+              top: "-30px",
+              width: "100%",
+              height: "100%",
+              overflow: "visible",
             }}
           >
-            N7
-          </span>
+            <defs>
+              <linearGradient id="n7CtaTextStroke79" x1="40%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stopColor="#006efdff" stopOpacity="0.85" />
+                <stop offset="100%" stopColor="#001C26" stopOpacity="0.02" />
+              </linearGradient>
+            </defs>
+            <text
+              x="100%"
+              y="0"
+              textAnchor="end"
+              dominantBaseline="hanging"
+              className="font-archivo font-medium"
+              style={{
+                fontSize: "clamp(200px, 40vw, 573px)",
+                fill: "transparent",
+                stroke: "url(#n7CtaTextStroke79)",
+                strokeWidth: "1.59px",
+              }}
+            >
+              N7
+            </text>
+          </svg>
         </div>
 
         <div className="relative z-10 px-8 sm:px-12 lg:px-16 py-16 lg:py-24 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-10 lg:gap-20">

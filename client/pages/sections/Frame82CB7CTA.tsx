@@ -4,24 +4,42 @@ export default function Frame82CB7CTA() {
     <section className="bg-[#000D12] px-6 sm:px-10 lg:px-20 py-16 lg:py-[127px]">
       <div
         className="relative rounded-[27px] overflow-hidden px-6 sm:px-16 py-16 lg:py-[112px] flex flex-col lg:flex-row items-start lg:items-center justify-between gap-10"
-        style={{ background: "linear-gradient(99deg, #031E2A -12.22%, #000D12 59.26%)" }}
+        style={{ background: "linear-gradient(99deg, #031E2A -12.22%, #000D12 30.26%)" }}
       >
-        {/* Watermark */}
-        <div
+        {/* Watermark with gradient stroke */}
+        <svg
           aria-hidden
-          className="absolute select-none pointer-events-none font-archivo font-medium leading-[120%] opacity-50 text-right"
+          className="absolute select-none pointer-events-none opacity-50"
           style={{
-            fontSize: "clamp(200px, 40vw, 573px)",
             right: "-5%",
-            top: "-161px",
-            WebkitTextStrokeWidth: "1.59px",
-            WebkitTextStrokeColor: "#000",
-            color: "transparent",
-            WebkitTextFillColor: "transparent",
+            top: "-30px",
+            width: "100%",
+            height: "100%",
+            overflow: "visible",
           }}
         >
-          CB7
-        </div>
+          <defs>
+            <linearGradient id="cb7TextStroke82" x1="40%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stopColor="#006efdff" stopOpacity="0.85" />
+              <stop offset="100%" stopColor="#001C26" stopOpacity="0.02" />
+            </linearGradient>
+          </defs>
+          <text
+            x="100%"
+            y="0"
+            textAnchor="end"
+            dominantBaseline="hanging"
+            className="font-archivo font-medium"
+            style={{
+              fontSize: "clamp(200px, 40vw, 573px)",
+              fill: "transparent",
+              stroke: "url(#cb7TextStroke82)",
+              strokeWidth: "1.59px",
+            }}
+          >
+            CB7
+          </text>
+        </svg>
 
         {/* Left text */}
         <div className="relative z-10 flex flex-col gap-8 max-w-[608px]">

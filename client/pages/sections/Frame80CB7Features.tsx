@@ -1,3 +1,5 @@
+import leftDashboardPng from "@/assets/left_dashboard.png";
+
 // Frame 80 — CB7 "Run a more efficient core banking" with checklist
 const checkItems = [
   "Customer-On Boarding",
@@ -38,17 +40,12 @@ export default function Frame80CB7Features() {
     <section className="bg-[#000D12] overflow-hidden">
       <div className="flex flex-col lg:flex-row items-center justify-between px-6 sm:px-10 lg:px-20 py-16 lg:py-20 gap-12 lg:gap-8">
         {/* Left: dashboard screenshot */}
-        <div className="relative w-full max-w-[520px] shrink-0 order-2 lg:order-1">
-          <div className="relative rounded-tl-[16px] rounded-tr-[16px] border border-[#00B4FD] overflow-hidden" style={{ paddingBottom: "63%" }}>
-            <div className="absolute inset-0 bg-[#D9D9D9]">
-              <img
-                src="https://api.builder.io/api/v1/image/assets/TEMP/c593846b3a4d98d36040b361fdcf765ba9007da7?width=1262"
-                alt="CB7 System"
-                className="w-full h-full object-cover opacity-80"
-              />
-            </div>
-          </div>
-          <div className="w-[calc(100%+88px)] -ml-11 h-[30px] rounded-b-[15px] border border-[#00B4FD]" />
+        <div className="w-full max-w-[780px] shrink-0 order-2 lg:order-1 lg:-translate-x-[260px]">
+          <img
+            src={leftDashboardPng}
+            alt="CB7 System"
+            className="w-full h-auto rounded-xl"
+          />
         </div>
 
         {/* Right: content */}
