@@ -1,31 +1,47 @@
+import dashboardPng from "@/assets/dashboard.png";
+
 // Frame 12 — CB7 cloud-based core banking intro
 export default function Frame12CB7Intro() {
   return (
     <section className="relative bg-[#000D12] overflow-hidden min-h-[500px] lg:min-h-[619px]">
-      {/* Huge watermark text */}
-      <div
+      {/* Huge watermark text with gradient stroke matching Figma spec */}
+      <svg
         aria-hidden
-        className="absolute select-none pointer-events-none font-archivo font-medium leading-[120%] opacity-50"
+        className="absolute select-none pointer-events-none w-[140%] h-full opacity-40"
         style={{
-          fontSize: "clamp(200px, 40vw, 573px)",
-          left: "-11%",
-          top: "-2px",
-          WebkitTextStrokeWidth: "1.59px",
-          WebkitTextStrokeColor: "#000",
-          color: "transparent",
-          WebkitTextFillColor: "transparent",
-          WebkitBackgroundClip: "text",
+          left: "-10%",
+          top: "7%",
         }}
+        viewBox="0 0 1200 600"
+        preserveAspectRatio="xMinYMin meet"
       >
-        CB7
-      </div>
+        <defs>
+          <linearGradient id="cb7TextStroke" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stopColor="#00B4FD" stopOpacity="0.9" />
+            <stop offset="100%" stopColor="#001C26" stopOpacity="0.4" />
+          </linearGradient>
+        </defs>
+        <text
+          x="0"
+          y="480"
+          className="font-archivo font-semibold"
+          style={{
+            fontSize: "580px",
+            fill: "transparent",
+            stroke: "url(#cb7TextStroke)",
+            strokeWidth: "1.59px",
+          }}
+        >
+          CB7
+        </text>
+      </svg>
 
       {/* Content */}
       <div className="relative z-10 flex flex-col lg:flex-row items-center lg:items-center justify-between px-6 sm:px-10 lg:px-20 py-16 lg:py-0 lg:min-h-[619px] gap-12 lg:gap-8">
         {/* Left: text */}
         <div className="flex flex-col gap-6 max-w-[608px] w-full lg:pt-0">
           <div className="flex flex-col gap-4">
-            <h2 className="font-archivo font-normal text-[#E9F4F9] text-[clamp(32px,4vw,53px)] leading-[120%] tracking-[-0.53px]">
+            <h2 className="font-archivo font-normal text-[#E9F4F9] text-[clamp(28px,3.5vw,46px)] leading-[120%] tracking-[-0.53px]">
               A complete cloud-based core banking.
             </h2>
             <p className="font-archivo text-[#E9F4F9] opacity-80 text-[16px] leading-[130%] max-w-[327px]">
@@ -52,19 +68,13 @@ export default function Frame12CB7Intro() {
           </div>
         </div>
 
-        {/* Right: dashboard screenshot in monitor frame */}
-        <div className="relative w-full max-w-[652px] shrink-0">
-          <div className="relative rounded-tl-[16px] rounded-tr-[16px] border border-[#00B4FD] overflow-hidden" style={{ paddingBottom: "62%" }}>
-            <div className="absolute inset-0 bg-[#D9D9D9]">
-              <img
-                src="https://api.builder.io/api/v1/image/assets/TEMP/975f9aa61b417cebcbfc1c31876adf1373b4e598?width=1262"
-                alt="CB7 Dashboard"
-                className="w-full h-full object-cover opacity-80"
-              />
-            </div>
-          </div>
-          {/* bottom bar */}
-          <div className="w-full h-[30px] rounded-b-[15px] border border-[#00B4FD]" />
+        {/* Right: dashboard screenshot */}
+        <div className="w-full max-w-[780px] shrink-0 lg:translate-x-[260px]">
+          <img
+            src={dashboardPng}
+            alt="CB7 Dashboard"
+            className="w-full h-auto rounded-xl"
+          />
         </div>
       </div>
     </section>
