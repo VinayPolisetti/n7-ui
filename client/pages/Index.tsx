@@ -1,7 +1,8 @@
 export default function Index() {
   return (
-    <main className="min-h-screen bg-[#000D12] font-archivo text-[#E9F4F9] overflow-x-hidden">
+    <main className="bg-[#000D12] font-archivo text-[#E9F4F9] overflow-x-hidden">
       <HeroSection />
+      <SolutionsSection />
     </main>
   );
 }
@@ -184,5 +185,131 @@ function TrustedBy() {
         </div>
       </div>
     </div>
+  );
+}
+
+// ─── Solutions Section ───────────────────────────────────────────────────────
+
+const solutions = [
+  {
+    id: 1,
+    title: "Core Banking CB7",
+    tag: null,
+    description:
+      "CB7 helps your financial institution improve the client experience, automate and optimize procedures, simplify banking operations for your employees, improve risk management, increase productivity, and ensure full regulatory compliance.",
+    icon: (
+      <svg width="44" height="44" viewBox="0 0 44 44" fill="none">
+        <path d="M22 4C22 4 28 10 28 22C28 34 22 40 22 40" stroke="#E9F4F9" strokeWidth="1.5" strokeLinecap="round"/>
+        <path d="M22 4C22 4 16 10 16 22C16 34 22 40 22 40" stroke="#E9F4F9" strokeWidth="1.5" strokeLinecap="round"/>
+        <path d="M4 22C4 22 10 28 22 28C34 28 40 22 40 22" stroke="#E9F4F9" strokeWidth="1.5" strokeLinecap="round"/>
+        <path d="M4 22C4 22 10 16 22 16C34 16 40 22 40 22" stroke="#E9F4F9" strokeWidth="1.5" strokeLinecap="round"/>
+        <path d="M7.51 7.51C7.51 7.51 13 16 22 16C31 16 36.49 7.51 36.49 7.51" stroke="#E9F4F9" strokeWidth="1.5" strokeLinecap="round"/>
+        <path d="M7.51 36.49C7.51 36.49 13 28 22 28C31 28 36.49 36.49 36.49 36.49" stroke="#E9F4F9" strokeWidth="1.5" strokeLinecap="round"/>
+      </svg>
+    ),
+  },
+  {
+    id: 2,
+    title: "Digital Banking N7",
+    tag: null,
+    description:
+      "N7 brings full capabilities across strategy, human-centred design, operations, engineering and data science to create and deliver disruptive innovation. Our approach to building digital banks is specifically designed to help clients",
+    icon: (
+      <svg width="44" height="44" viewBox="0 0 44 44" fill="none">
+        <circle cx="22" cy="6" r="3" stroke="#E9F4F9" strokeWidth="1.5"/>
+        <circle cx="22" cy="38" r="3" stroke="#E9F4F9" strokeWidth="1.5"/>
+        <circle cx="6" cy="22" r="3" stroke="#E9F4F9" strokeWidth="1.5"/>
+        <circle cx="38" cy="22" r="3" stroke="#E9F4F9" strokeWidth="1.5"/>
+        <path d="M22 9V19M22 25V35M9 22H19M25 22H35" stroke="#E9F4F9" strokeWidth="1.5" strokeLinecap="round"/>
+        <circle cx="22" cy="22" r="4" stroke="#E9F4F9" strokeWidth="1.5"/>
+      </svg>
+    ),
+  },
+  {
+    id: 3,
+    title: "Open Banking",
+    tag: null,
+    description:
+      "Our API banking helps you to gain actionable insights, enable account aggregation, streamline customer onboarding, KYC, and payment initiation, offer predictive budgeting tools, and introduce enhanced credit scoring.",
+    icon: (
+      <svg width="44" height="44" viewBox="0 0 44 44" fill="none">
+        <circle cx="22" cy="22" r="17" stroke="#E9F4F9" strokeWidth="1.5"/>
+        <path d="M13 13L31 31M31 13L13 31" stroke="#E9F4F9" strokeWidth="1.5" strokeLinecap="round"/>
+      </svg>
+    ),
+  },
+  {
+    id: 4,
+    title: "Loan Origination System",
+    tag: "NBFC",
+    description:
+      "N7 brings full capabilities across strategy, human-centred design, operations, engineering and data science to create and deliver disruptive innovation. Our approach to building digital banks is specifically designed to help clients",
+    icon: (
+      <svg width="44" height="44" viewBox="0 0 44 44" fill="none">
+        <path d="M22 4L24.5 18.5L38 16L26.5 23L38 30L24.5 27.5L22 42L19.5 27.5L6 30L17.5 23L6 16L19.5 18.5L22 4Z" stroke="#E9F4F9" strokeWidth="1.5" strokeLinejoin="round"/>
+      </svg>
+    ),
+  },
+  {
+    id: 5,
+    title: "Loan Management System",
+    tag: "NBFC",
+    description:
+      "N7 brings full capabilities across strategy, human-centred design, operations, engineering and data science to create and deliver disruptive innovation. Our approach to building digital banks is specifically designed to help clients",
+    icon: (
+      <svg width="44" height="44" viewBox="0 0 44 44" fill="none">
+        <path d="M22 4V40M4 22H40M8.69 8.69L35.31 35.31M35.31 8.69L8.69 35.31" stroke="#E9F4F9" strokeWidth="1.5" strokeLinecap="round"/>
+      </svg>
+    ),
+  },
+];
+
+function SolutionsSection() {
+  return (
+    <section className="bg-[#040D12] px-6 sm:px-10 lg:px-20 py-20 lg:py-28">
+      <div className="flex flex-col lg:flex-row gap-16 lg:gap-12">
+        {/* Left column */}
+        <div className="flex flex-col gap-10 lg:gap-16 lg:w-[38%] shrink-0">
+          <h2 className="font-archivo font-medium text-brand-light text-[32px] sm:text-[40px] lg:text-[48px] leading-[115%] tracking-[-0.5px]">
+            All of our solutions are tailor-made to your needs
+          </h2>
+          <button className="cta-button cta-secondary self-start">
+            Request Demo
+          </button>
+        </div>
+
+        {/* Right column — card grid */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-12 lg:gap-x-12 lg:gap-y-16 flex-1">
+          {solutions.map((s) => (
+            <div key={s.id} className="flex flex-col gap-4">
+              {/* Icon row + optional tag */}
+              <div className="flex items-start justify-between">
+                <div className="opacity-90">{s.icon}</div>
+                {s.tag && (
+                  <span className="font-chivo-mono text-[#E9F4F9] text-xs tracking-widest opacity-60 pt-1">
+                    {s.tag}
+                  </span>
+                )}
+              </div>
+              <h3 className="font-archivo font-medium text-brand-light text-xl lg:text-2xl leading-[130%] mt-2">
+                {s.title}
+              </h3>
+              <p className="font-archivo font-normal text-brand-light opacity-70 text-sm lg:text-[15px] leading-[160%]">
+                {s.description}
+              </p>
+              <a
+                href="#"
+                className="inline-flex items-center gap-2 font-chivo-mono text-[#00B4FD] text-xs tracking-widest uppercase underline underline-offset-4 mt-1 hover:opacity-80 transition-opacity"
+              >
+                Learn More
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                  <path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="#00B4FD" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
+                </svg>
+              </a>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
   );
 }
